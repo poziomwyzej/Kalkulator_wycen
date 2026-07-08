@@ -1,5 +1,5 @@
 /* Wycena Zabudów — Poziom Wyżej — service worker (offline) */
-const CACHE = 'wycena-pw-v3';   // przy każdej aktualizacji plików podbij numer: v2, v3…
+const CACHE = 'wycena-pw-v6';   // przy każdej aktualizacji plików podbij numer: v2, v3…
 const ASSETS = [
   './',
   './index.html',

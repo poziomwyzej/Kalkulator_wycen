@@ -143,32 +143,6 @@ td.act{width:38px;text-align:center}
 @media(max-width:640px){.restore-bar{padding:11px 13px;gap:9px}.restore-bar .btn{flex:1;justify-content:center}}
 @media print{.restore-bar{display:none!important}}
 /* Obrzeże — panel przewidywanej ilości */
-.projtime{margin-top:14px;background:var(--card);border:1px solid var(--accent-line);border-radius:14px;box-shadow:var(--shadow);padding:14px 18px 16px}
-.pt-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.pt-left{display:flex;align-items:center;gap:12px}
-.pt-ic{width:38px;height:38px;border-radius:10px;background:var(--accent-soft);color:var(--accent-deep);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.pt-ic svg{width:20px;height:20px}
-.pt-title{font-family:var(--display);font-weight:600;font-size:14.5px;color:var(--ink)}
-.pt-sub{font-size:11.5px;color:var(--muted);margin-top:2px}
-.pt-auto{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--graphite);cursor:pointer}
-.pt-auto input{width:15px;height:15px;accent-color:var(--accent-deep)}
-.pt-rows{margin-top:12px;display:flex;flex-direction:column;gap:7px}
-.pt-row{display:flex;align-items:center;gap:9px}
-.pt-name{flex:1;min-width:0;border:1px solid var(--line-strong);border-radius:8px;padding:8px 11px;font-size:13px;background:#fff}
-.pt-name:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
-.pt-inp{display:flex;align-items:center;gap:6px;flex-shrink:0}
-.pt-hrs{font-family:var(--mono);font-size:15px;font-weight:600;color:var(--blue);text-align:right;border:1px solid var(--line-strong);border-radius:8px;padding:8px 10px;width:78px;background:#fff}
-.pt-hrs:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
-.pt-inp i{font-style:normal;font-size:13px;color:var(--muted);font-family:var(--mono)}
-.pt-del{width:30px;height:30px;border:none;background:transparent;color:var(--muted-2);font-size:20px;line-height:1;cursor:pointer;border-radius:8px;flex-shrink:0}
-.pt-del:hover{background:#f4ece0;color:var(--danger,#b23b3b)}
-.pt-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:11px;flex-wrap:wrap}
-.pt-add{border:1px dashed var(--accent-line);background:transparent;color:var(--accent-deep);font-weight:600;font-size:12.5px;padding:8px 13px;border-radius:9px;cursor:pointer}
-.pt-add:hover{background:var(--accent-soft)}
-.pt-total{font-size:13px;color:var(--graphite)}
-.pt-total b{font-family:var(--mono);font-size:16px;color:var(--accent-deep)}
-.pt-cnt{color:var(--muted);font-size:11.5px;margin-left:4px}
-@media(max-width:640px){.projtime{padding:12px 14px}.pt-name{font-size:16px}.pt-hrs{font-size:16px}.pt-foot{gap:8px}.pt-add{width:100%;text-align:center}}.obrz-panel{margin:6px 14px 12px;background:#fcfbf7;border:1px solid var(--accent-line);border-radius:11px;padding:13px 15px}
 .obrz-title{font-family:var(--display);font-weight:600;font-size:12.5px;color:var(--ink);margin-bottom:10px}
 .obrz-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .obrz-cell{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 10px}
@@ -338,7 +312,10 @@ td.act{width:38px;text-align:center}
 .firma-terms{padding:0 20px 18px}
 .firma-terms textarea,.field textarea{font-family:var(--body);font-size:13.5px;color:var(--ink);border:1px solid var(--line-strong);border-radius:8px;padding:8px 10px;width:100%;resize:vertical}
 .firma-terms textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
-.brand-contact{font-size:11px;color:#b8b1a2;margin-top:4px;line-height:1.5}
+.brand-contact{font-size:11px;color:#b8b1a2;margin-top:4px;line-height:1.5;display:flex;gap:14px;flex-wrap:wrap}
+.bc-link{display:inline-flex;align-items:center;gap:5px;color:#b8b1a2;text-decoration:none}
+.bc-link svg{width:12px;height:12px;flex-shrink:0}
+.bc-link:hover{color:var(--accent);text-decoration:underline}
 .brand .logo .mark img{width:26px;height:26px;object-fit:contain;border-radius:5px;display:block}
 .brand .logo .mark.has-img{background:transparent;width:auto;height:auto;padding:0}
 
@@ -572,7 +549,7 @@ tr.dimrow td{padding:0 8px 10px}
   .tline.grand{background:var(--ink)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .summary{break-inside:avoid}
   /* BOM-only print mode */
-  body.only-bom .meta,body.only-bom #sections,body.only-bom .summary,body.only-bom #offerTerms,body.only-bom .cennik,body.only-bom .firma,body.only-bom .projtime,body.only-bom #projWrap{display:none!important}
+  body.only-bom .meta,body.only-bom #sections,body.only-bom .summary,body.only-bom #offerTerms,body.only-bom .cennik,body.only-bom .firma{display:none!important}
   body.only-bom #bomCard{display:block!important;border:none}
   body.only-bom #bomCard .sec-head{border-bottom:2px solid var(--ink)}
   body.only-bom #bomCard .chev,body.only-bom #bomCard .sec-head .unit,body.only-bom #bomCard .sec-head .sec-sum{display:none}
@@ -608,7 +585,6 @@ tr.dimrow td{padding:0 8px 10px}
 
 <div class="toolbar">
   <div class="toolbar-inner">
-    <button class="btn primary" onclick="addRowMenu()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>Dodaj pozycję</button>
     <button class="btn" onclick="openCennik()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>Cennik</button>
     <button class="btn" onclick="openFirma()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V10l-6-3"/></svg>Dane firmy</button>
     <button class="btn" onclick="openBOM()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11H3v10h6zM21 3h-6v18h6zM15 7H9v14h6z"/></svg>Zamówienie (BOM)</button>
@@ -658,7 +634,7 @@ tr.dimrow td{padding:0 8px 10px}
           <div class="field"><label>Adres</label><input id="f_adres" placeholder="ul. …, 00-000 Miasto" oninput="applyFirma()"></div>
           <div class="field"><label>NIP</label><input id="f_nip" placeholder="000-000-00-00" oninput="applyFirma()"></div>
           <div class="field"><label>Telefon</label><input id="f_tel" value="+48 504 900 932" placeholder="+48 …" oninput="applyFirma()"></div>
-          <div class="field"><label>E-mail</label><input id="f_email" placeholder="biuro@…" oninput="applyFirma()"></div>
+          <div class="field"><label>E-mail</label><input id="f_email" value="poziomwyzej.wwa@gmail.com" placeholder="biuro@…" oninput="applyFirma()"></div>
           <div class="field"><label>WWW</label><input id="f_www" placeholder="www.…" oninput="applyFirma()"></div>
           <div class="field"><label>Nr konta</label><input id="f_konto" placeholder="PL00 0000 …" oninput="applyFirma()"></div>
         </div>
@@ -699,8 +675,6 @@ tr.dimrow td{padding:0 8px 10px}
     </div>
   </div>
 
-  <!-- Projektowanie / rozkrój -->
-  <div id="projWrap"></div>
 
   <!-- Cennik -->
   <div class="section cennik collapsed" id="cennikCard">
@@ -1012,52 +986,6 @@ function setMarkupMode(mode){
 let obrzNad=20, obrzNormMb=20, obrzNormMin=30, obrzAuto=true;
 /* Płyty — norma cięcia/wiercenia CNC → dział 06 */
 let cncMin=45, cncAuto=true;
-/* Projektowanie/rozkrój — godziny rozpisane na zabudowy/pomieszczenia → dział 06 */
-let projItems=[{n:'',h:''}], projAuto=true;
-function projTotal(){ return projItems.reduce((a,it)=>a+parseNum(it.h),0); }
-function renderProj(){
-  const host=document.getElementById('projWrap'); if(!host) return;
-  const rows=projItems.map((it,ix)=>`
-    <div class="pt-row">
-      <input class="pt-name" placeholder="np. Kuchnia / Zabudowa garderoby / Łazienka" value="${escapeAttr(it.n||'')}" oninput="projUpd(${ix},'n',this.value)">
-      <div class="pt-inp"><input class="pt-hrs" type="number" step="0.5" min="0" placeholder="0" value="${it.h}" oninput="projUpd(${ix},'h',this.value)"><i>h</i></div>
-      <button class="pt-del" title="Usuń pozycję" onclick="projDel(${ix})">×</button>
-    </div>`).join('');
-  host.innerHTML=`
-    <div class="projtime">
-      <div class="pt-top">
-        <div class="pt-left">
-          <span class="pt-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg></span>
-          <div>
-            <div class="pt-title">Projektowanie i rozkrój</div>
-            <div class="pt-sub">Rozpisz godziny na zabudowy / pomieszczenia — suma trafia do działu 06</div>
-          </div>
-        </div>
-        <label class="pt-auto"><input type="checkbox" id="proj_auto" ${projAuto?'checked':''} onchange="projAutoSet()"> auto → 06</label>
-      </div>
-      <div class="pt-rows">${rows}</div>
-      <div class="pt-foot">
-        <button class="pt-add" onclick="projAdd()">+ dodaj zabudowę / pomieszczenie</button>
-        <div class="pt-total">Razem: <b id="proj_total">0 h</b> <span class="pt-cnt" id="proj_cnt"></span></div>
-      </div>
-    </div>`;
-  applyProj();
-}
-function projUpd(ix,field,val){ if(projItems[ix]){ projItems[ix][field]=val; if(field==='h') recalc(); else {const c=document.getElementById('proj_cnt'); if(c)c.textContent=`(${projItems.filter(x=>x.n||x.h).length} poz.)`;} } }
-function projAdd(){ projItems.push({n:'',h:''}); renderProj(); const rows=document.querySelectorAll('#projWrap .pt-name'); const last=rows[rows.length-1]; if(last) last.focus(); }
-function projDel(ix){ projItems.splice(ix,1); if(!projItems.length) projItems=[{n:'',h:''}]; renderProj(); recalc(); }
-function projAutoSet(){ const a=document.getElementById('proj_auto'); if(a) projAuto=a.checked; recalc(); }
-function applyProj(){
-  const total=projTotal();
-  const t=document.getElementById('proj_total'); if(t) t.textContent=numFmt.format(total)+' h';
-  const c=document.getElementById('proj_cnt'); if(c) c.textContent=`(${projItems.filter(x=>x.n||x.h).length} poz.)`;
-  if(!projAuto) return;
-  const i=(model.uslugi||[]).findIndex(r=>/projekt/i.test(r.d||''));
-  if(i<0) return;
-  model.uslugi[i].q = total>0 ? Math.round(total*100)/100 : '';
-  const inp=document.getElementById('q_uslugi_'+i); if(inp) inp.value=(total>0?String(model.uslugi[i].q).replace('.',','):'');
-  const v=document.getElementById('v_uslugi_'+i); if(v) v.textContent=pln(parseNum(model.uslugi[i].q)*parseNum(model.uslugi[i].p));
-}
 /* Obrzeże — konfigurator rodzaj + dekor Egger */
 const OBRZ_TYPES=['Obrzeże ABS 2 mm','Obrzeże ABS 1 mm','Obrzeże ABS 0,8 mm','Obrzeże ABS 0,4 mm','Obrzeże PMMA 3D 2 mm'];
 let obrzDekor='W1000 ST9';
@@ -1354,10 +1282,6 @@ function delRow(sid,idx){
 function toggleSec(sid,e){
   if(e && e.target.closest('input,button,.chip')) return;
   document.querySelector(`.section[data-id="${sid}"]`).classList.toggle('collapsed');
-}
-function addRowMenu(){
-  document.querySelector('#sections .section')?.scrollIntoView({behavior:'smooth'});
-  addRow(SECTIONS[0].id);
 }
 
 /* ---------------- Cennik ---------------- */
@@ -1678,15 +1602,22 @@ function fv(id){const el=document.getElementById(id);return el?el.value.trim():'
 function applyFirma(){
   const nazwa=fv('f_nazwa')||'Poziom Wyżej';
   const sub=fv('f_sub')||'Projektowanie i produkcja zabudów meblowych · CNC';
-  document.getElementById('brandName').textContent=nazwa;
+  const osoba=fv('f_osoba');
+  document.getElementById('brandName').textContent=nazwa+(osoba?(' - '+osoba):'');
   document.getElementById('brandSub').textContent=sub;
   const mark=document.getElementById('brandMark');
   if(logoDataURL){ mark.className='mark has-img'; mark.innerHTML=`<img src="${logoDataURL}" alt="logo">`; }
   else { mark.className='mark'; mark.textContent=(nazwa.split(/\s+/).map(w=>w[0]).join('').slice(0,2)||'PW').toUpperCase(); }
   const logoPrev=document.getElementById('logoPreview');
   logoPrev.innerHTML = logoDataURL?`<img src="${logoDataURL}" alt="logo">`:'<span class="logo-empty">Brak logo</span>';
-  const contact=[fv('f_adres'),[fv('f_tel'),fv('f_email')].filter(Boolean).join(' · '),[fv('f_www'),fv('f_nip')&&('NIP '+fv('f_nip'))].filter(Boolean).join(' · ')].filter(Boolean).join('<br>');
-  document.getElementById('brandContact').innerHTML=contact;
+  const esc=x=>String(x||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+  const tel=fv('f_tel'), mail=fv('f_email');
+  const icoTel='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.2a2 2 0 0 1 2.11-.45c.85.29 1.73.51 2.63.63A2 2 0 0 1 22 16.92z"/></svg>';
+  const icoMail='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>';
+  const parts=[];
+  if(tel)  parts.push('<a class="bc-link" href="tel:'+esc(tel.replace(/[\s-]/g,''))+'">'+icoTel+'<span>'+esc(tel)+'</span></a>');
+  if(mail) parts.push('<a class="bc-link" href="mailto:'+esc(mail)+'">'+icoMail+'<span>'+esc(mail)+'</span></a>');
+  document.getElementById('brandContact').innerHTML=parts.join('');
   const footParts=[nazwa,fv('f_osoba'),fv('f_adres'),fv('f_nip')&&('NIP '+fv('f_nip')),fv('f_tel'),fv('f_email'),fv('f_konto')&&('Konto: '+fv('f_konto'))].filter(Boolean);
   document.getElementById('foot_firma').textContent=footParts.join(' · ');
   markDirty();
@@ -1851,7 +1782,6 @@ function recalc(){
   markDirty();
   applyObrzeze();
   applyCnc();
-  applyProj();
   let matRaw=0, uslugi=0, plyty=0, liczba=0;
   SECTIONS.forEach(s=>{
     const sum=sectionSum(s.id);
@@ -1859,7 +1789,7 @@ function recalc(){
     if(MATERIAL_IDS.includes(s.id)) matRaw+=sum;
     if(SERVICE_IDS.includes(s.id)) uslugi+=sum;
     if(s.id==='plyty') plyty=sum;
-    liczba += model[s.id].filter(r=>String(r.d||'').trim()!=='').length;
+    liczba += model[s.id].filter(r=>String(r.d||'').trim()!=='' && parseNum(r.q)*parseNum(r.p)>0).length;
   });
   const clampPct=(v,max=100)=>Math.min(max,Math.max(0,v));
   const odpadPct   = clampPct(parseNum(document.getElementById('p_odpad').value));
@@ -1952,7 +1882,7 @@ function collect(){
   };
   const firma={};
   ['nazwa','osoba','sub','adres','nip','tel','email','www','konto','warunki','zakres','offertitle','offerdetail','termin','gwarancja','wcenie'].forEach(k=>firma[k]=(document.getElementById('f_'+k)||{}).value||'');
-  return {meta,params,sections:model,catalog:SECTIONS.map(s=>({id:s.id,items:s.catalog})),firma,logo:logoDataURL,sheet:SHEET_M2,decors:DECORS,obrz:{nad:obrzNad,nmb:obrzNormMb,nmin:obrzNormMin,auto:obrzAuto},cnc:{min:cncMin,auto:cncAuto},proj:{items:projItems,auto:projAuto},bomUwagi:(document.getElementById('bom_uwagi')||{}).value||'',version:7,app:'Poziom Wyżej — Wycena zabudów'};
+  return {meta,params,sections:model,catalog:SECTIONS.map(s=>({id:s.id,items:s.catalog})),firma,logo:logoDataURL,sheet:SHEET_M2,decors:DECORS,obrz:{nad:obrzNad,nmb:obrzNormMb,nmin:obrzNormMin,auto:obrzAuto},cnc:{min:cncMin,auto:cncAuto},bomUwagi:(document.getElementById('bom_uwagi')||{}).value||'',version:7,app:'Poziom Wyżej — Wycena zabudów'};
 }
 function saveJSON(){
   const data=collect();
@@ -1973,14 +1903,8 @@ function applyProject(d){
       if(Array.isArray(d.decors)&&d.decors.length) DECORS=d.decors.map(x=>typeof x==='string'?{c:x,h:'#D9D4C7'}:x);
       if(d.obrz){obrzNad=d.obrz.nad??obrzNad;obrzNormMb=d.obrz.nmb??obrzNormMb;obrzNormMin=d.obrz.nmin??obrzNormMin;obrzAuto=d.obrz.auto??obrzAuto;}
       if(d.cnc){cncMin=d.cnc.min??cncMin;cncAuto=d.cnc.auto??cncAuto;}
-      if(d.proj){
-        if(Array.isArray(d.proj.items)&&d.proj.items.length) projItems=d.proj.items.map(x=>({n:x.n||'',h:x.h??''}));
-        else if(d.proj.h!=null&&d.proj.h!=='') projItems=[{n:'',h:d.proj.h}];
-        else projItems=[{n:'',h:''}];
-        projAuto=d.proj.auto??true;
-      }
       if(d.bomUwagi!=null){const bu=document.getElementById('bom_uwagi');if(bu)bu.value=d.bomUwagi;}
-      renderCennik();renderSections();renderProj();applyFirma();recalc(); _dirty=false;
+      renderCennik();renderSections();applyFirma();recalc(); _dirty=false;
 }
 function loadJSON(ev){
   const f=ev.target.files[0];if(!f)return;
@@ -2065,10 +1989,9 @@ const OFFER_GROUPS=[
   {label:'Projekt, wykonanie, montaż i transport', ids:['uslugi']},
 ];
 function draftZakres(){
-  const rooms=projItems.filter(x=>x.n).map(x=>x.n.trim()).filter(Boolean);
   const hasLak=(model.lakier||[]).some(r=>r.d);
   const hasBlum=(model.okucia||[]).some(r=>/blum/i.test(r.d||''));
-  let t='Przedmiot oferty: wykonanie zabudowy meblowej na wymiar wg projektu i ustaleń z Zamawiającym'+(rooms.length?` (${rooms.join(', ')})`:'')+'.\n';
+  let t='Przedmiot oferty: wykonanie zabudowy meblowej na wymiar wg projektu i ustaleń z Zamawiającym.\n';
   t+='Zakres obejmuje: korpusy z płyty meblowej, '+(hasLak?'fronty lakierowane oraz ':'')+'fronty, obrzeża ABS, okucia i akcesoria'+(hasBlum?' (m.in. systemy Blum z cichym domykiem)':'')+', montaż u Zamawiającego oraz transport i wniesienie.\n';
   t+='Cena zawiera projekt, materiał, wykonanie i montaż. Szczegółowa specyfikacja materiałowa i kolorystyka wg zatwierdzonego projektu.';
   const el=document.getElementById('f_zakres'); if(el){ el.value=t; } toast('Wstawiono szkic zakresu — możesz go dopracować');
@@ -2180,13 +2103,13 @@ function printOffer(){
 function printDoc(){window.print();}
 function resetAll(){
   if(!confirm('Wyczyścić całą wycenę i przywrócić przykładowe pozycje?'))return;
-  initModel();projItems=[{n:'',h:''}];renderSections();renderProj();recalc();clearAutosave();dismissRestore();_dirty=false;toast('Wyczyszczono');
+  initModel();renderSections();recalc();clearAutosave();dismissRestore();_dirty=false;toast('Wyczyszczono');
 }
 function loadDemo(){
   const sv=(id,v)=>{const e=document.getElementById(id); if(e) e.value=v;};
   sv('f_nazwa','Poziom Wyżej'); sv('f_osoba','Kamil Bartosik'); sv('f_sub','Projektowanie i produkcja zabudów meblowych · CNC');
   sv('f_adres','ul. Stolarska 12, 05-082 Stare Babice'); sv('f_nip','118-000-00-00');
-  sv('f_tel','+48 504 900 932'); sv('f_email','biuro@poziomwyzej.pl'); sv('f_www','www.poziomwyzej.pl');
+  sv('f_tel','+48 504 900 932'); sv('f_email','poziomwyzej.wwa@gmail.com'); sv('f_www','www.poziomwyzej.pl');
   sv('f_konto','PL61 1090 1014 0000 0712 1981 2874');
   sv('f_warunki','Cena zawiera pomiar, projekt, materiał, wykonanie, montaż i transport. Termin realizacji 5–6 tygodni od akceptacji projektu i wpłaty zaliczki. Gwarancja 24 miesiące na meble i okucia.');
   sv('f_offertitle','OFERTA'); sv('f_offerdetail','dzialy');
@@ -2235,9 +2158,8 @@ function loadDemo(){
     {d:'Pomiar u klienta',q:2,p:90},
     {d:'Transport',q:2,p:100},
     {d:'Dostawa + wniesienie',q:1,p:150}];
-  projItems=[{n:'Kuchnia',h:'6'},{n:'Garderoba',h:'3'},{n:'Łazienka — szafka podumywalkowa',h:'2'}];
-  obrzNad=20; obrzNormMb=20; obrzNormMin=30; obrzAuto=true; cncMin=45; cncAuto=true; projAuto=true;
-  renderCennik(); renderSections(); renderProj(); applyFirma();
+  obrzNad=20; obrzNormMb=20; obrzNormMin=30; obrzAuto=true; cncMin=45; cncAuto=true;
+  renderCennik(); renderSections(); applyFirma();
   const md=document.getElementById('m_data'); if(md) md.valueAsDate=new Date();
   recalc(); renderBOM(); draftZakres();
   document.querySelector('#sections .section')?.scrollIntoView({behavior:'smooth',block:'start'});
@@ -2307,7 +2229,6 @@ function dismissRestore(clear){ if(clear) clearAutosave(); const b=document.getE
 initModel();
 renderCennik();
 renderSections();
-renderProj();
 applyFirma();
 document.getElementById('m_data').valueAsDate=new Date();
 recalc();
